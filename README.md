@@ -4,6 +4,7 @@ A Python tkinter simulation of evolving agents under 3 different food conditions
 
 **Author:** Nicholas Tividad
 **Module:** COMP4105 - Designing Intelligent Agents
+**Repository:** https://github.com/NicoTividad/COMP4105-natural-selection-simulation
 
 ---
 
@@ -61,7 +62,7 @@ Reads `results/results.csv` and produces the 3-panel figure plus printed ANOVA a
 
 ## Demo videos
 
-Two short demonstrations are included alongside the code.
+Two short demonstrations are included in the Moodle zip submission. They are excluded from the GitHub repository due to file size limits.
 
 `video-1-50ms-tick-speed-1-generation-high-food.mov` shows 1 full generation under high food at slowed playback (50 ms per tick) to make the mechanics visible.
 
