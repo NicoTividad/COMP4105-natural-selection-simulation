@@ -2,8 +2,8 @@
 
 A Python tkinter simulation of evolving agents under 3 different food conditions. Watches evolution of movement speed and sensing range across 50 generations.
 
-**Author:** Nicholas Tividad
-**Module:** COMP4105 - Designing Intelligent Agents
+**Author:** Nicholas Tividad <br>
+**Module:** COMP4105 - Designing Intelligent Agents<br>
 **Repository:** https://github.com/NicoTividad/COMP4105-natural-selection-simulation
 
 ---
